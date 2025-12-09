@@ -15,7 +15,7 @@ import tw.ispan.model.UsersDAO;
 
 public class homeWork {
 
-    // 清除畫面
+    // 清除畫面你好
     public static void clearConsole() {
         for (int i = 0; i < 50; ++i) System.out.println();
     }
